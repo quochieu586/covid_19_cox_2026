@@ -1,0 +1,24 @@
+covariate,"Full period 01/2020-06/2024, cuts [240,1030]","End 06/2022, cut [561]"
+classification_HIGH-INCOME,1.19 (p=0.065),1.13 (p=0.262)
+classification_LOW-INCOME,0.90 (p=0.371),0.79 (p=0.120)
+classification_LOWER-MIDDLE INCOME,0.90 (p=0.339),0.79 (p=0.075)
+continent_Africa,0.67 (p=0.001),0.91 (p=0.713)
+continent_Asia,1.00 (p=1.000),1.39 (p=0.082)
+continent_Europe,1.05 (p=0.543),1.41 (p=0.052)
+continent_North America,1.00 (p=1.000),1.31 (p=0.090)
+continent_South America,1.02 (p=0.764),1.33 (p=0.013)
+group_Authoritarian,0.82 (p=0.040),0.66 (p=0.001)
+group_Full democracy,1.00 (p=1.000),0.98 (p=0.833)
+group_Hybrid regime,1.00 (p=1.000),0.95 (p=0.665)
+median_age,1.87 (p=0.000),2.31 (p=0.000)
+people_fully_vaccinated_per_hundred::strata_1,1.01 (p=0.925),0.26 (p=0.000)
+people_fully_vaccinated_per_hundred::strata_2,0.50 (p=0.000),0.83 (p=0.424)
+people_fully_vaccinated_per_hundred::strata_3,1.00 (p=1.000),
+population,1.00 (p=1.000),0.71 (p=0.056)
+start_date,1.81 (p=0.000),4.10 (p=0.000)
+stringency_index::strata_1,1.00 (p=1.000),2.04 (p=0.007)
+stringency_index::strata_2,1.40 (p=0.061),1.39 (p=0.241)
+stringency_index::strata_3,1.00 (p=1.000),
+total_tests_per_thousand::strata_1,1.02 (p=0.888),1.64 (p=0.000)
+total_tests_per_thousand::strata_2,1.03 (p=0.695),1.16 (p=0.327)
+total_tests_per_thousand::strata_3,1.13 (p=0.167),

@@ -103,6 +103,7 @@ Early Warning System
 
 | Notebook | Description |
 |----------|-------------|
+| [`study_period_selection.ipynb`](notebooks/study_period_selection.ipynb) | Diagnostic plots (RED transitions per month, risk set, reported covariates, Kaplan–Meier) used to choose the end of the study period (`END_DATE = 2022-06-30`). |
 | [`missing_imputation.ipynb`](notebooks/missing_imputation.ipynb) | Demonstrates the complete missing-value imputation pipeline from the raw OWID dataset to the final modeling datasets. |
 | [`fitting_cox_model.ipynb`](notebooks/fitting_cox_model.ipynb) | Fits the proposed time-varying Cox model and reproduces the experimental results reported in the manuscript. |
 | [`early_warning_system.ipynb`](notebooks/early_warning_system.ipynb) | Demonstrates the deployment of the proposed survival model as an early warning system. |
@@ -115,6 +116,7 @@ Early Warning System
 |--------|-------------|
 | [`preprocess.py`](src/preprocess.py) | Data preprocessing, feature engineering, and dataset preparation. |
 | [`model.py`](src/model.py) | Implementation of the time-varying Cox survival model. |
+| [`study_period.py`](src/study_period.py) | Truncation of the data at the chosen end date and the diagnostic figures. |
 | [`metric.py`](src/metric.py) | Evaluation metrics and utility functions. |
 
 ---
@@ -136,6 +138,7 @@ Early Warning System
 
 3. Execute the notebooks in the following order:
 
+   0. `study_period_selection.ipynb` (choice of `END_DATE`; set `END_DATE = None` in the other notebooks to reproduce the full-period analysis)
    1. `missing_imputation.ipynb`
    2. `fitting_cox_model.ipynb`
    3. `early_warning_system.ipynb`
